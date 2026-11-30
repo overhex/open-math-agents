@@ -1,0 +1,40 @@
+00:10:45 budget (GITHUB_TOKEN, limit 5000): core 4753, graphql 5000, queue 0, busy 0/32
+00:10:45 budget pace: 13 calls/min, 42 min to reset, slots allowed 32
+00:11:00 budget (GITHUB_TOKEN, limit 5000): core 4752, graphql 5000, queue 0, busy 0/32
+00:11:00 budget pace: 10 calls/min, 42 min to reset, slots allowed 32
+00:11:14 budget (GITHUB_TOKEN, limit 5000): core 4750, graphql 5000, queue 0, busy 0/32
+00:11:15 budget pace: 9 calls/min, 42 min to reset, slots allowed 32
+00:11:29 budget (GITHUB_TOKEN, limit 5000): core 4749, graphql 5000, queue 0, busy 0/32
+00:11:30 budget pace: 7 calls/min, 42 min to reset, slots allowed 32
+00:11:44 budget (GITHUB_TOKEN, limit 5000): core 4748, graphql 5000, queue 0, busy 0/32
+00:11:44 budget pace: 6 calls/min, 41 min to reset, slots allowed 32
+00:11:59 budget (GITHUB_TOKEN, limit 5000): core 4747, graphql 5000, queue 0, busy 0/32
+00:11:59 budget pace: 5 calls/min, 41 min to reset, slots allowed 32
+00:12:15 budget (GITHUB_TOKEN, limit 5000): core 4744, graphql 5000, queue 0, busy 0/32
+00:12:15 budget pace: 7 calls/min, 41 min to reset, slots allowed 32
+00:12:30 budget (GITHUB_TOKEN, limit 5000): core 4743, graphql 5000, queue 0, busy 0/32
+00:12:30 budget pace: 6 calls/min, 40 min to reset, slots allowed 32
+00:12:44 budget (GITHUB_TOKEN, limit 5000): core 4742, graphql 5000, queue 0, busy 0/32
+00:12:45 budget pace: 5 calls/min, 40 min to reset, slots allowed 32
+00:12:59 budget (GITHUB_TOKEN, limit 5000): core 4741, graphql 5000, queue 0, busy 0/32
+00:12:59 budget pace: 4 calls/min, 40 min to reset, slots allowed 32
+00:13:14 budget (GITHUB_TOKEN, limit 5000): core 4739, graphql 5000, queue 0, busy 0/32
+00:13:14 budget pace: 5 calls/min, 40 min to reset, slots allowed 32
+00:13:29 budget (GITHUB_TOKEN, limit 5000): core 4738, graphql 5000, queue 0, busy 0/32
+00:13:29 budget pace: 4 calls/min, 40 min to reset, slots allowed 32
+00:13:45 budget (GITHUB_TOKEN, limit 5000): core 4737, graphql 5000, queue 0, busy 0/32
+00:13:45 budget pace: 3 calls/min, 39 min to reset, slots allowed 32
+00:13:59 budget (GITHUB_TOKEN, limit 5000): core 4735, graphql 5000, queue 0, busy 0/32
+00:14:00 budget pace: 4 calls/min, 39 min to reset, slots allowed 32
+00:14:14 budget (GITHUB_TOKEN, limit 5000): core 4733, graphql 5000, queue 0, busy 0/32
+00:14:14 budget pace: 5 calls/min, 39 min to reset, slots allowed 32
+00:14:29 budget (GITHUB_TOKEN, limit 5000): core 4732, graphql 5000, queue 0, busy 0/32
+00:14:29 budget pace: 4 calls/min, 39 min to reset, slots allowed 32
+00:14:44 budget (GITHUB_TOKEN, limit 5000): core 4731, graphql 5000, queue 0, busy 0/32
+00:14:44 budget pace: 4 calls/min, 38 min to reset, slots allowed 32
+00:15:00 budget (GITHUB_TOKEN, limit 5000): core 4724, graphql 5000, queue 0, busy 0/32
+00:15:00 budget pace: 11 calls/min, 38 min to reset, slots allowed 32
+00:15:15 budget (GITHUB_TOKEN, limit 5000): core 4722, graphql 5000, queue 0, busy 0/32
+00:15:15 budget pace: 10 calls/min, 38 min to reset, slots allowed 32
+00:15:29 budget (GITHUB_TOKEN, limit 5000): core 4720, graphql 5000, queue 0, busy 0/32
+00:15:30 budget pace: 9 calls/min, 38 min to reset, slots allowed 32
